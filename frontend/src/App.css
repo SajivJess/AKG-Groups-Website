@@ -1,0 +1,368 @@
+/* Import Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&family=Inter:wght@300;400;500;600;700&display=swap');
+
+/* Scroll Animations */
+@keyframes slide-in-left {
+  from {
+    opacity: 0;
+    transform: translateX(-60px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes slide-in-right {
+  from {
+    opacity: 0;
+    transform: translateX(60px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes slide-in-top {
+  from {
+    opacity: 0;
+    transform: translateY(-60px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes slide-in-bottom {
+  from {
+    opacity: 0;
+    transform: translateY(60px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fade-in-scale {
+  from {
+    opacity: 0;
+    transform: scale(0.9);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes diagonal-slide {
+  from {
+    opacity: 0;
+    transform: translateX(-30px) translateY(-30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0) translateY(0);
+  }
+}
+
+/* Animation Classes */
+.animate-slide-in-left {
+  animation: slide-in-left 1s ease-out forwards;
+}
+
+.animate-slide-in-right {
+  animation: slide-in-right 1s ease-out forwards;
+}
+
+.animate-slide-in-top {
+  animation: slide-in-top 1s ease-out forwards;
+}
+
+.animate-slide-in-bottom {
+  animation: slide-in-bottom 1s ease-out forwards;
+}
+
+.animate-fade-in-scale {
+  animation: fade-in-scale 0.8s ease-out forwards;
+}
+
+.animate-diagonal-slide {
+  animation: diagonal-slide 1s ease-out forwards;
+}
+
+/* Typography */
+.App {
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", "Roboto", "Oxygen", "Ubuntu", "Cantarell", "Fira Sans", "Droid Sans", "Helvetica Neue", sans-serif;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'Poppins', sans-serif;
+  font-weight: 800;
+}
+
+/* Smooth Scrolling */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f1f1f1;
+}
+
+::-webkit-scrollbar-thumb {
+<<<<<<< HEAD
+  background: linear-gradient(90deg, #c89e3b 0%, #fffbe6 50%, #c89e3b 100%);
+  background-size: 200% 100%;
+  animation: shimmer 2s infinite linear;
+=======
+  background: #CA8A04;
+>>>>>>> e62d9c6cf527b31b37a7a8471193f0ae9e85552a
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+<<<<<<< HEAD
+  background: linear-gradient(90deg, #c89e3b 0%, #fffbe6 50%, #c89e3b 100%);
+  background-size: 200% 100%;
+  animation: shimmer 2s infinite linear;
+=======
+  background: #B8790A;
+>>>>>>> e62d9c6cf527b31b37a7a8471193f0ae9e85552a
+}
+
+/* Intersection Observer Animations */
+.animate-on-scroll {
+  opacity: 0;
+  transform: translateY(50px);
+  transition: all 0.8s ease-out;
+}
+
+.animate-on-scroll.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.animate-on-scroll-left {
+  opacity: 0;
+  transform: translateX(-50px);
+  transition: all 0.8s ease-out;
+}
+
+.animate-on-scroll-left.is-visible {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+.animate-on-scroll-right {
+  opacity: 0;
+  transform: translateX(50px);
+  transition: all 0.8s ease-out;
+}
+
+.animate-on-scroll-right.is-visible {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+/* Gradient Text Effect */
+<<<<<<< HEAD
+.gradient-text, .glitter-gold {
+  background: linear-gradient(90deg, #c89e3b 0%, #fffbe6 50%, #c89e3b 100%);
+  background-size: 200% 100%;
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: shimmer 2s infinite linear;
+  font-weight: bold;
+  position: relative;
+  display: inline-block;
+=======
+.gradient-text {
+  background: linear-gradient(135deg, #CA8A04, #B8790A);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+>>>>>>> e62d9c6cf527b31b37a7a8471193f0ae9e85552a
+}
+
+/* Hover Effects */
+.hover-lift {
+  transition: all 0.3s ease;
+}
+
+.hover-lift:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 20px 40px rgba(202, 138, 4, 0.2);
+}
+
+/* Custom Shapes */
+.diagonal-cut::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 80px;
+  background: linear-gradient(135deg, transparent 50%, white 50%);
+  z-index: 1;
+}
+
+/* Loading Animation */
+@keyframes pulse-gold {
+  0%, 100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.5;
+  }
+}
+
+.animate-pulse-gold {
+  animation: pulse-gold 2s ease-in-out infinite;
+}
+
+<<<<<<< HEAD
+/* Glittery Gold Effect */
+.glitter-gold {
+  position: relative;
+  display: inline-block;
+  color: #fff;
+  background: linear-gradient(90deg, #c89e3b 0%, #fffbe6 50%, #c89e3b 100%);
+  background-size: 200% 100%;
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: shimmer 2s infinite linear;
+  font-weight: bold;
+}
+
+@keyframes shimmer {
+  0% { background-position: 200% 0; }
+  100% { background-position: -200% 0; }
+}
+
+.glitter-gold::after {
+  content: '';
+  position: absolute;
+  top: 0; left: 0; right: 0; bottom: 0;
+  pointer-events: none;
+  background: url('https://i.imgur.com/8bKQ557.png'); /* transparent sparkle PNG */
+  background-size: cover;
+  opacity: 0.4;
+  mix-blend-mode: lighten;
+  animation: sparkle 1.5s infinite linear;
+}
+
+@keyframes sparkle {
+  0% { opacity: 0.4; }
+  50% { opacity: 0.7; }
+  100% { opacity: 0.4; }
+}
+
+/* Gold Texture Classes */
+.gold-texture-border {
+  border-width: 3px;
+  border-style: solid;
+  border-image: url('https://www.transparenttextures.com/patterns/gold-fibers.png') 30 round;
+}
+
+.gold-texture-text {
+  background: url('https://www.transparenttextures.com/patterns/gold-fibers.png') repeat;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  color: transparent;
+  font-weight: bold;
+}
+
+=======
+>>>>>>> e62d9c6cf527b31b37a7a8471193f0ae9e85552a
+/* Responsive Design Helpers */
+@media (max-width: 768px) {
+  .text-responsive-xl {
+    font-size: 2.5rem !important;
+    line-height: 3rem !important;
+  }
+  
+  .text-responsive-2xl {
+    font-size: 3rem !important;
+    line-height: 3.5rem !important;
+  }
+  
+  .text-responsive-6xl {
+    font-size: 4rem !important;
+    line-height: 4.5rem !important;
+  }
+}
+
+/* Focus States */
+button:focus,
+input:focus,
+textarea:focus {
+<<<<<<< HEAD
+  outline: 2px solid transparent;
+  box-shadow: 0 0 0 2px #c89e3b, 0 0 8px 2px #fffbe6;
+  animation: shimmer 2s infinite linear;
+=======
+  outline: 2px solid #CA8A04;
+  outline-offset: 2px;
+>>>>>>> e62d9c6cf527b31b37a7a8471193f0ae9e85552a
+}
+
+/* Selection Color */
+::selection {
+<<<<<<< HEAD
+  background: linear-gradient(90deg, #c89e3b 0%, #fffbe6 50%, #c89e3b 100%);
+  background-size: 200% 100%;
+  animation: shimmer 2s infinite linear;
+  color: white;
+}
+
+/* Add padding to the top of the main content to prevent overlap with the navbar */
+.main-content {
+  padding-top: 80px; /* Adjust based on navbar height */
+}
+
+/* Add margin to the header section to ensure visibility */
+.header {
+  margin-top: 120px; /* Adjust based on navbar height */
+}
+
+/* Adjust positioning for the Sqft Built text to ensure it is below the navbar */
+.sqft-built {
+  position: relative;
+  margin-top: 120px; /* Adjust based on navbar height */
+  z-index: 10;
+}
+
+/* Global Background - Marble Texture */
+body {
+  background-image: url('pics/background.jpg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+}
+
+/* Exclude hero section from background */
+.hero-section {
+  background: none !important;
+}
+
+/* Add overlay for better text readability on sections with marble background */
+.marble-overlay {
+  background: rgba(255, 255, 255, 0.9);
+  backdrop-filter: blur(5px);
+=======
+  background-color: #CA8A04;
+  color: white;
+>>>>>>> e62d9c6cf527b31b37a7a8471193f0ae9e85552a
+}
